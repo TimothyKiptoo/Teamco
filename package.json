@@ -1,0 +1,11 @@
+{
+  "name": "teamco-medstore",
+  "version": "1.0.0",
+  "description": "TEAMCO Medical Equipment E-commerce",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}

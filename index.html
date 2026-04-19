@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TEAMCO — Certified Medical Equipment | East Africa</title>
+  <meta name="description" content="Quality refurbished medical equipment for hospitals and clinics across East Africa. GE, Philips, Siemens and more.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="container">
+    <span>📍 Nairobi, Kenya | +254 700 000 000 | info@teamco.co.ke</span>
+    <span>Mon–Fri 8AM–6PM | Sat 9AM–2PM</span>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container">
+    <div class="nav-logo">
+      <!-- SVG logo here (same as mockup) -->
+      <div class="nav-logo-text">
+        <div class="brand">TEAMCO</div>
+        <div class="tagline">Your on-time medical solution partner</div>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="shop.html">Equipment</a>
+      <a href="shop.html?cat=spare-parts">Spare Parts</a>
+      <a href="contact.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <a href="cart.html" class="cart-icon">
+        🛒 <span class="cart-count" id="cart-count">0</span>
+      </a>
+      <a href="checkout.html" class="btn-quote">Request Quote</a>
+    </div>
+  </div>
+</nav>
+
+<!-- SEARCH -->
+<div class="search-section">
+  <div class="container">
+    <input class="search-input" id="search-input" placeholder="Search by equipment name, brand or model…">
+    <button class="btn btn-primary" id="search-btn">Search</button>
+    <div class="pill active" data-cat="all">All</div>
+    <div class="pill" data-cat="imaging">Imaging</div>
+    <div class="pill" data-cat="surgical">Surgical</div>
+    <div class="pill" data-cat="monitoring">Monitoring</div>
+    <div class="pill" data-cat="laboratory">Lab</div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-eyebrow">✓ WHO-Certified Refurbished Equipment</div>
+      <h1 class="hero-title">Certified Medical Equipment<br>Delivered Across East Africa</h1>
+      <p class="hero-sub">Quality refurbished diagnostic and surgical equipment at 40–70% below new prices. Serving hospitals, clinics & NGOs in Kenya, Uganda & Tanzania.</p>
+      <div class="hero-btns">
+        <a href="shop.html" class="btn btn-copper">Browse Equipment →</a>
+        <a href="contact.html" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.4)">Request a Quote</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="n">1,200+</div><div class="l">Equipment items</div></div>
+        <div class="stat"><div class="n">340+</div><div class="l">Facilities served</div></div>
+        <div class="stat"><div class="n">5</div><div class="l">Countries</div></div>
+        <div class="stat"><div class="n">12 mo</div><div class="l">Avg. warranty</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="container">
+    <div class="trust-item"><div class="trust-dot"></div>WHO-compliant refurbishment</div>
+    <div class="trust-item"><div class="trust-dot"></div>12-month warranty on all units</div>
+    <div class="trust-item"><div class="trust-dot"></div>Nairobi delivery in 3–5 days</div>
+    <div class="trust-item"><div class="trust-dot"></div>M-Pesa & institutional invoicing</div>
+    <div class="trust-item"><div class="trust-dot"></div>After-sales service support</div>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Shop by Category</h2>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card" onclick="location.href='shop.html?cat=imaging'"><div class="cat-icon">🩻</div><div class="cat-name">Imaging</div><div class="cat-count">187 items</div></div>
+      <div class="cat-card" onclick="location.href='shop.html?cat=laboratory'"><div class="cat-icon">🔬</div><div class="cat-name">Laboratory</div><div class="cat-count">214 items</div></div>
+      <div class="cat-card" onclick="location.href='shop.html?cat=monitoring'"><div class="cat-icon">🫀</div><div class="cat-name">Monitoring</div><div class="cat-count">156 items</div></div>
+      <div class="cat-card" onclick="location.href='shop.html?cat=surgical'"><div class="cat-icon">⚕️</div><div class="cat-name">Surgical</div><div class="cat-count">98 items</div></div>
+      <div class="cat-card" onclick="location.href='shop.html?cat=dental'"><div class="cat-icon">🦷</div><div class="cat-name">Dental</div><div class="cat-count">73 items</div></div>
+      <div class="cat-card" onclick="location.href='shop.html?cat=spare-parts'"><div class="cat-icon">🔧</div><div class="cat-name">Spare Parts</div><div class="cat-count">430+ items</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Featured Equipment</h2>
+      <a href="shop.html" class="section-link">View all →</a>
+    </div>
+    <div class="prod-grid" id="featured-grid"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">TEAMCO</div>
+        <p>The East Africa Medical Company Limited — supplying certified refurbished medical equipment to healthcare facilities across Kenya, Uganda, Tanzania, Rwanda & Ethiopia since 2010.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Equipment</h4>
+        <a href="shop.html?cat=imaging">Imaging</a>
+        <a href="shop.html?cat=laboratory">Laboratory</a>
+        <a href="shop.html?cat=monitoring">Monitoring</a>
+        <a href="shop.html?cat=surgical">Surgical</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About TEAMCO</a>
+        <a href="#">Certifications</a>
+        <a href="#">Careers</a>
+        <a href="#">Blog</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="contact.html">Request Quote</a>
+        <a href="#">After-Sales Service</a>
+        <a href="#">Warranty Policy</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bar">
+    <div class="container" style="display:flex;justify-content:space-between">
+      <p>© 2026 The East Africa Medical Company Limited (TEAMCO). All rights reserved.</p>
+      <p>Reg. No. CPR/2010/14872 · VAT PIN P051234567Z</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

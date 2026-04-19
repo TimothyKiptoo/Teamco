@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — TEAMCO</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- (same topbar + navbar) -->
+
+<div class="container">
+  <h2 style="padding:24px 0 0;font-size:22px;color:var(--blue)">Checkout</h2>
+  <div class="checkout-layout">
+    <div class="checkout-form">
+
+      <div class="form-section">
+        <h3>Contact Information</h3>
+        <div class="form-row">
+          <div class="form-group"><label>Full Name *</label><input id="f-name" placeholder="Dr. Jane Wanjiru"></div>
+          <div class="form-group"><label>Email *</label><input id="f-email" type="email" placeholder="jane@hospital.or.ke"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Phone (M-Pesa) *</label><input id="f-phone" placeholder="0712345678"></div>
+          <div class="form-group"><label>Organisation</label><input id="f-org" placeholder="Kenyatta National Hospital"></div>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <h3>Delivery Address</h3>
+        <div class="form-group"><label>Street / Building</label><input id="f-address" placeholder="Upper Hill Medical Centre, 3rd Floor"></div>
+        <div class="form-row">
+          <div class="form-group"><label>City</label><input id="f-city" placeholder="Nairobi"></div>
+          <div class="form-group"><label>Country</label>
+            <select id="f-country">
+              <option>Kenya</option><option>Uganda</option><option>Tanzania</option><option>Rwanda</option><option>Ethiopia</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <h3>Payment Method</h3>
+        <div class="payment-methods">
+          <div class="pay-method active" data-method="mpesa">
+            <div class="pm-icon">📱</div>
+            <div class="pm-label">M-Pesa</div>
+            <div style="font-size:10px;color:#aaa;margin-top:2px">STK Push</div>
+          </div>
+          <div class="pay-method" data-method="card">
+            <div class="pm-icon">💳</div>
+            <div class="pm-label">Card</div>
+            <div style="font-size:10px;color:#aaa;margin-top:2px">Visa / Mastercard</div>
+          </div>
+          <div class="pay-method" data-method="invoice">
+            <div class="pm-icon">🏦</div>
+            <div class="pm-label">Invoice</div>
+            <div style="font-size:10px;color:#aaa;margin-top:2px">LPO / Institutional</div>
+          </div>
+          <div class="pay-method" data-method="bank">
+            <div class="pm-icon">🏧</div>
+            <div class="pm-label">Bank Transfer</div>
+            <div style="font-size:10px;color:#aaa;margin-top:2px">EFT / RTGS</div>
+          </div>
+        </div>
+
+        <div id="mpesa-fields">
+          <p style="font-size:12px;color:#555;background:#EEF5FC;padding:10px;border-radius:6px">
+            📱 An M-Pesa STK push will be sent to your phone number above. Enter your PIN to complete payment.
+          </p>
+        </div>
+        <div id="card-fields" style="display:none">
+          <div class="form-group"><label>Card Number</label><input placeholder="4111 1111 1111 1111"></div>
+          <div class="form-row">
+            <div class="form-group"><label>Expiry</label><input placeholder="MM/YY"></div>
+            <div class="form-group"><label>CVV</label><input placeholder="123"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Order Summary -->
+    <div class="cart-summary">
+      <h3 style="font-size:15px;font-weight:700;margin-bottom:16px">Order Summary</h3>
+      <div id="order-items"></div>
+      <div class="summary-row"><span>Subtotal</span><span id="order-subtotal"></span></div>
+      <div class="summary-row"><span>Delivery</span><span>TBD</span></div>
+      <div class="summary-row" style="border:none;font-weight:800">
+        <span>Total</span><span class="summary-total" id="order-total"></span>
+      </div>
+      <button class="btn btn-copper" id="place-order-btn" style="width:100%;margin-top:16px;padding:14px;font-size:15px">
+        Place Order
+      </button>
+      <p style="font-size:10px;color:#aaa;text-align:center;margin-top:10px">
+        🔒 Secured by Safaricom Daraja API
+      </p>
+    </div>
+  </div>
+</div>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/checkout.js"></script>
+</body>
+</html>
